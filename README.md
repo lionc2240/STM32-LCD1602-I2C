@@ -10,3 +10,5 @@
 
 # Circuit
 ![](https://github.com/lionc2240/STM32-LCD1602-I2C/blob/main/LCD1602-STM32C8T6-circuit.png)
+
+Special thanks: https://www.micropeta.com/video57
