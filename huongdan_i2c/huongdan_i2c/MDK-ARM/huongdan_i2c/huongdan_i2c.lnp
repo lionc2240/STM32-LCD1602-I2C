@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"huongdan_i2c\startup_stm32f103xb.o"
+"huongdan_i2c\liquidcrystal_i2c_1.o"
+"huongdan_i2c\main.o"
+"huongdan_i2c\stm32f1xx_it.o"
+"huongdan_i2c\stm32f1xx_hal_msp.o"
+"huongdan_i2c\stm32f1xx_hal_gpio_ex.o"
+"huongdan_i2c\stm32f1xx_hal_i2c.o"
+"huongdan_i2c\stm32f1xx_hal.o"
+"huongdan_i2c\stm32f1xx_hal_rcc.o"
+"huongdan_i2c\stm32f1xx_hal_rcc_ex.o"
+"huongdan_i2c\stm32f1xx_hal_gpio.o"
+"huongdan_i2c\stm32f1xx_hal_dma.o"
+"huongdan_i2c\stm32f1xx_hal_cortex.o"
+"huongdan_i2c\stm32f1xx_hal_pwr.o"
+"huongdan_i2c\stm32f1xx_hal_flash.o"
+"huongdan_i2c\stm32f1xx_hal_flash_ex.o"
+"huongdan_i2c\stm32f1xx_hal_exti.o"
+"huongdan_i2c\system_stm32f1xx.o"
+--strict --scatter "huongdan_i2c\huongdan_i2c.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "huongdan_i2c.map" -o huongdan_i2c\huongdan_i2c.axf
